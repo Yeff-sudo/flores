@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f9f0ff, #e6f7ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #ff66b2, #cc66ff);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.flower-decoration {
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.7;
+}
+
+.top-left {
+    top: 15px;
+    left: 20px;
+}
+
+.top-right {
+    top: 15px;
+    right: 20px;
+}
+
+.bottom-left {
+    bottom: 15px;
+    left: 20px;
+}
+
+.bottom-right {
+    bottom: 15px;
+    right: 20px;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.flower-selection {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.bouquet-preview {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    color: #ff66b2;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.flower-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.flower-option {
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    padding: 15px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.flower-option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.flower-option.selected {
+    border-color: #ff66b2;
+    background-color: #fff0f7;
+}
+
+.flower-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+.flower-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.bouquet-display {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    border: 2px dashed #ddd;
+}
+
+.placeholder {
+    color: #999;
+    font-style: italic;
+    text-align: center;
+}
+
+.bouquet-flower {
+    font-size: 2.5rem;
+    transition: transform 0.3s ease;
+}
+
+.bouquet-flower:hover {
+    transform: scale(1.2);
+}
+
+.message-container {
+    background: linear-gradient(135deg, #fff0f7, #f0f8ff);
+    border-radius: 15px;
+    padding: 25px;
+    width: 100%;
+    border-left: 5px solid #ff66b2;
+    display: none;
+}
+
+.message-title {
+    color: #ff66b2;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.message-content {
+    color: #555;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.action-button {
+    background: linear-gradient(135deg, #ff66b2, #cc66ff);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px;
+    width: calc(100% - 10px);
+}
+
+.action-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 102, 178, 0.4);
+}
+
+.action-button.secondary {
+    background: linear-gradient(135deg, #cccccc, #999999);
+}
+
+.action-button.secondary:hover {
+    box-shadow: 0 5px 15px rgba(153, 153, 153, 0.4);
+}
+
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .flower-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+}

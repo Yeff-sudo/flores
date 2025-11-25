@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramo de Flores para Paula</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="flower-decoration top-left">🌸</div>
+            <div class="flower-decoration top-right">🌹</div>
+            <h1>Ramo de Flores para Paula</h1>
+            <p class="subtitle">Crea un ramo especial y descubre un mensaje único</p>
+            <div class="flower-decoration bottom-left">🌺</div>
+            <div class="flower-decoration bottom-right">🌷</div>
+        </header>
+        
+        <div class="content">
+            <div class="flower-selection">
+                <h2>Selecciona las flores para tu ramo</h2>
+                <div class="flower-grid" id="flowerGrid">
+                    <!-- Las flores se cargarán con JavaScript -->
+                </div>
+                <button class="action-button" id="createBouquet">Crear Ramo</button>
+                <button class="action-button secondary" id="resetBouquet">Reiniciar</button>
+            </div>
+            
+            <div class="bouquet-preview">
+                <h2>Tu Ramo para Paula</h2>
+                <div class="bouquet-display" id="bouquetDisplay">
+                    <p class="placeholder">Selecciona flores para crear tu ramo especial</p>
+                </div>
+                <div class="message-container" id="messageContainer">
+                    <!-- El mensaje se mostrará aquí -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
